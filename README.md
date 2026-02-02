@@ -1,0 +1,2 @@
+# DataPlatform_DE25_Rikard_Oledal_BranchProject
+DataPlatform course at STI
